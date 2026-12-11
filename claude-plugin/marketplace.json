@@ -1,0 +1,12 @@
+{
+  "name": "mentormatch-design-skill",
+  "description": "Мои плагины для дизайна в Figma",
+  "owner": { "name": "lysnaveaurenmyralis-arch" },
+  "plugins": [
+    {
+      "name": "mentormatch",
+      "source": "./plugins/mentormatch",
+      "description": "Дизайн-система Mentor Match: правила сборки макетов в Figma, каталог компонентов, токены"
+    }
+  ]
+}
